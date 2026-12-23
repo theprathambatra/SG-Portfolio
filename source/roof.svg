@@ -1,0 +1,16 @@
+<svg viewBox="0 0 1600 1060" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<defs><mask id="oculus"><rect width="1600" height="1060" fill="white"/><rect x="545" y="404" width="510" height="252" rx="126" fill="black"/></mask></defs>
+<g mask="url(#oculus)"><rect width="1600" height="1060" fill="var(--blue)"/>
+<g fill="none" stroke="#05060b">
+<rect class="rib" x="545" y="404" width="510" height="252" rx="126" stroke-width="22"/>
+<rect class="rib" x="500" y="368" width="600" height="324" rx="162" stroke-width="6"/>
+<rect class="rib" x="455" y="332" width="690" height="396" rx="198" stroke-width="2"/>
+<rect class="rib" x="410" y="296" width="780" height="468" rx="234" stroke-width="2"/>
+<rect class="rib" x="365" y="260" width="870" height="540" rx="270" stroke-width="2"/>
+<rect class="rib" x="320" y="224" width="960" height="612" rx="306" stroke-width="2"/>
+<rect class="rib" x="275" y="188" width="1050" height="684" rx="342" stroke-width="2"/>
+<rect class="rib" x="230" y="152" width="1140" height="756" rx="378" stroke-width="2"/>
+<rect class="rib" x="185" y="116" width="1230" height="828" rx="414" stroke-width="2"/>
+<rect class="rib" x="140" y="80" width="1320" height="900" rx="450" stroke-width="2"/>
+<rect class="rib" x="95" y="44" width="1410" height="972" rx="486" stroke-width="2"/>
+<g class="spokes" stroke-width="1.5"><path d="M800 530l1130 0"/><path d="M800 530l1125 111"/><path d="M800 530l1108 220"/><path d="M800 530l1081 328"/><path d="M800 530l1044 432"/><path d="M800 530l997 533"/><path d="M800 530l940 628"/><path d="M800 530l874 717"/><path d="M800 530l799 799"/><path d="M800 530l717 874"/><path d="M800 530l628 940"/><path d="M800 530l533 997"/><path d="M800 530l432 1044"/><path d="M800 530l328 1081"/><path d="M800 530l220 1108"/><path d="M800 530l111 1125"/><path d="M800 530l0 1130"/><path d="M800 530l-111 1125"/><path d="M800 530l-220 1108"/><path d="M800 530l-328 1081"/><path d="M800 530l-432 1044"/><path d="M800 530l-533 997"/><path d="M800 530l-628 940"/><path d="M800 530l-717 874"/><path d="M800 530l-799 799"/><path d="M800 530l-874 717"/><path d="M800 530l-940 628"/><path d="M800 530l-997 533"/><path d="M800 530l-1044 432"/><path d="M800 530l-1081 328"/><path d="M800 530l-1108 220"/><path d="M800 530l-1125 111"/><path d="M800 530l-1130 0"/><path d="M800 530l-1125 -111"/><path d="M800 530l-1108 -220"/><path d="M800 530l-1081 -328"/><path d="M800 530l-1044 -432"/><path d="M800 530l-997 -533"/><path d="M800 530l-940 -628"/><path d="M800 530l-874 -717"/><path d="M800 530l-799 -799"/><path d="M800 530l-717 -874"/><path d="M800 530l-628 -940"/><path d="M800 530l-533 -997"/><path d="M800 530l-432 -1044"/><path d="M800 530l-328 -1081"/><path d="M800 530l-220 -1108"/><path d="M800 530l-111 -1125"/><path d="M800 530l0 -1130"/><path d="M800 530l111 -1125"/><path d="M800 530l220 -1108"/><path d="M800 530l328 -1081"/><path d="M800 530l432 -1044"/><path d="M800 530l533 -997"/><path d="M800 530l628 -940"/><path d="M800 530l717 -874"/><path d="M800 530l799 -799"/><path d="M800 530l874 -717"/><path d="M800 530l940 -628"/><path d="M800 530l997 -533"/><path d="M800 530l1044 -432"/><path d="M800 530l1081 -328"/><path d="M800 530l1108 -220"/><path d="M800 530l1125 -111"/></g></g></g></svg>

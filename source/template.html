@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#2b47ff">
+<title>Sarthak Goel | Toronto</title>
+<meta name="description" content="Sarthak Goel’s portfolio of customer service, operations, event supervision and brand communications work in Toronto.">
+<link rel="preload" href="assets/sarthak.webp" as="image" fetchpriority="high">
+<link rel="icon" href="assets/sg.svg?v=3"><link rel="preload" as="font" crossorigin href="assets/gasoek.woff" type="font/woff">
+<link rel="stylesheet" href="style.css?v=3"><link rel="stylesheet" href="motion.css?v=3">
+<script>
+try{if(!sessionStorage.sgIntro&&!location.hash)document.documentElement.classList.add('intro');sessionStorage.sgIntro=1;if(localStorage.sgGold==='yes')document.documentElement.classList.add('gold')}catch{}</script>
+</head>
+<body>
+<a href="#home" class="skip">Skip to content</a>
+<div class="loader" aria-hidden="true"><div><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i></div></div>
+<header>
+<a href="#home" class="logo" aria-label="Sarthak Goel home"><img src="assets/sg.svg?v=3" alt="SG"></a>
+<nav aria-label="Main navigation"><a href="#work">Work</a><a href="#services">Skills</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#lab">Lab</a></nav>
+<a class="talk" href="mailto:sarthakgoel.mail01@gmail.com">Let’s talk</a>
+</header>
+<main id="portfolio">
+<section id="home" aria-label="Introduction">
+<div class="scene">
+<svg class="sky" viewBox="0 0 1320 850" preserveAspectRatio="none" aria-hidden="true">
+<path fill="#1e39e6" d="M0 0H1320V424Q530 735 0 274Z"/>
+<g class="clouds">
+<path fill="#4b62f9" d="M-110 -8H372Q452 122 395 176Q500 164 516 260Q602 235 661 293Q679 323 543 319Q262 318 -110 145Z"/>
+<path fill="#465df8" d="M1410 10Q1103 146 1129 229Q1118 255 1155 278Q1118 273 1127 299Q1084 299 1086 330Q1064 328 1059 359Q999 341 968 409Q908 374 869 403Q773 363 710 419Q600 358 526 391Q505 402 520 438Q888 560 1410 263Z"/>
+<path fill="#5b72fa" d="M1368 54Q1082 193 1154 274Q1128 272 1132 298Q1096 302 1090 332Q1068 330 1062 364L967 435Q1308 386 1368 174ZM512 414Q508 378 600 377Q675 381 741 423Q793 395 898 415L854 461Q426 500 470 438Q477 427 515 429Z"/>
+<path fill="#435af7" d="M-35 244Q286 559 1006 476Q1232 450 1381 373L1381 413Q671 694 -35 471Z"/>
+</g></svg>
+<div class="actor">{{portrait}}</div>
+<div id="flutter" aria-hidden="true"><i></i><i></i></div>
+</div>
+<div class="hello"><h1 aria-label="Hey!"><span>H</span><span>E</span><span>Y</span><span>!</span></h1><p>Welcome to the portfolio of <strong>Sarthak Goel</strong>. I work with people across Toronto, from commuters at Union Station to guests at the Canadian National Exhibition. Take a look around!</p></div>
+</section>
+<section id="work" class="reveal" aria-label="Work">
+<h2>Work</h2>
+{{hills}}
+<div class="carousel" role="region" aria-label="Work experience" aria-roledescription="carousel" tabindex="0">
+<button aria-label="Previous role" class="previous">←</button><div class="workcard" aria-live="polite"></div><button aria-label="Next role" class="next">→</button>
+</div>
+{{bike}}
+</section>
+<section id="services" class="reveal">
+<div class="lead"><h2>Skills</h2><p>On a busy shift, I might be answering a visitor’s question, coordinating a team or writing an incident report. These are the skills I draw on. <a href="#contact">Get in touch</a>.</p></div>
+<div class="rail" tabindex="0" role="region" aria-label="Skills. Drag or use the arrow keys to browse."><div class="tags"></div></div>
+<svg viewBox="0 0 1500 330" preserveAspectRatio="none" class="waves" aria-hidden="true"><path/><path/><path/><path/><path/></svg>
+</section>
+<section id="stadium" data-anchor="about" aria-label="About" class="reveal">
+<div class="arena">
+<div class="grounds" aria-hidden="true">
+<div class="stands"></div>
+<div class="grass">{{pitch}}</div>
+</div>
+<div class="roof" aria-hidden="true">{{roof}}</div>
+<div class="board">
+<div class="biography"><h2>About</h2>
+<div><h3>Bio</h3><p>I’m Sarthak, a Toronto-based customer service and operations professional. I speak English and Hindi. At Union Station, I help travellers find their way, respond to concerns and coordinate with emergency crews.</p><p>I studied public relations and digital marketing at York University after earning my BA at the University of Delhi.</p></div>
+<div><h3>Education</h3><p><b>York University</b><br>Digital and Content Marketing, 2025<br>Public Relations, 2024</p><p><b>University of Delhi</b><br>Bachelor of Arts, 2023</p><a href="#resume">View résumé</a></div></div>
+<div class="scores"><div class="score" aria-live="polite"><div>Home<b id="leftscore">0</b></div>–<div>Away<b id="rightscore">0</b></div></div><div class="ticker"><div></div></div></div></div>
+<div class="playhint">Drag and release to shoot</div>
+<div class="ball-shadow" aria-hidden="true"></div>
+<button tabindex="-1" id="ball" aria-label="Kick the football. Drag and release, or use the left and right arrow keys to shoot." title="Drag and release to shoot"><canvas width="200" height="200"></canvas></button>
+<div class="goal-call" aria-hidden="true">Goal!</div>
+</div><div class="runway"></div>
+</section>
+<div class="outro">
+<div class="curl"><svg viewBox="0 0 1400 350" aria-label="Ready to play?" role="img"><path fill="var(--blue)" d="M0 105Q328 -56 687 102T1400 93V351H0Z"/><path id="curve" fill="none" d="M50 230Q341 101 682 242T1350 229"/><g class="playLetters" fill="white" font-family="Display" font-size="111"></g></svg></div>
+<section id="contact" aria-label="Contact" class="reveal">
+{{guitar}}
+<address><a href="mailto:sarthakgoel.mail01@gmail.com">sarthakgoel.mail01@gmail.com</a><a href="tel:+16477176619">+1 (647) 717-6619</a><a href="https://www.linkedin.com/in/sarthakgoel2311/" target="_blank" rel="noopener">LinkedIn</a></address>
+</section>
+</div></main>
+<main id="subpage" hidden></main>
+<footer><a href="#home" aria-label="Back to top"><img src="assets/sg.svg?v=3" alt="SG"></a><span>© 2026 Sarthak Goel</span><a href="#resume">Résumé</a></footer>
+<button id="gold" aria-pressed="false" aria-label="Toggle gold mode">Gold<i></i></button><canvas id="dust" aria-hidden="true"></canvas><div class="wipe"></div>
+<script src="app.js?v=3"></script><script src="motion.js?v=3"></script></body></html>

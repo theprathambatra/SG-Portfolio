@@ -1,0 +1,81 @@
+/* Both expressions share an eye rig in portrait coordinates. */
+#smile{opacity:0;transition:opacity .24s ease-in-out}
+:is(.happy,.gold) #smile{opacity:1}
+.eye{transition:scale .2s}
+.gold .eye{scale:1 .92}
+.logo img{width:clamp(48px,3.85vw,78px)}.logo:hover img{transform:scale(1.08,.95)}
+.loader div{aspect-ratio:118/70}
+@media(max-width:768px){.logo img{width:38px}}
+.rail{touch-action:pan-y;overflow:hidden;overscroll-behavior-x:contain}
+.seen .tag,.waves,.seen .board{animation:none}
+.tag{backdrop-filter:none;transition:none;transform-origin:50% var(--pin)}
+.tags{isolation:isolate}.rod{display:none}.hole{overflow:visible}
+.hole:after{width:30%;background:linear-gradient(0deg,var(--blue) 25%,#111 26%,#333 31% 66%,#999 73%,var(--blue) 76%);transform:translate(-50%,-50%) rotate(var(--counter,0deg))}
+.tag .code{position:relative}
+.tag .code:after{content:"";position:absolute;top:var(--pin);left:50%;width:90%;height:clamp(10px,1.2vw,16px);background:linear-gradient(#999,#333 20% 80%,#000);transform-origin:left center;transform:translateY(-50%) rotate(var(--counter,0deg));z-index:2}
+.hole{z-index:1}.hole:after{z-index:2}
+.tags:before{top:calc(6vw + var(--pin) + 2px)}
+@media(max-width:768px){.tags:before{top:calc(10vw + var(--pin) + 2px)}}
+.picture .photo:before{transition:none}
+.picture:hover .photo:before{transform:translate(-50%,-50%)}
+.ripples{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#services{padding-bottom:clamp(190px,22vw,440px)}
+.waves{left:0;width:100%;height:clamp(190px,22vw,440px);bottom:-2px}
+.waves path{fill:var(--blue)}
+.waves path:nth-child(1){fill:color-mix(in srgb,var(--blue) 68%,white)}
+.waves path:nth-child(2){fill:color-mix(in srgb,var(--blue) 80%,white)}
+.waves path:nth-child(3){fill:color-mix(in srgb,var(--blue) 85%,#171347)}
+.waves path:nth-child(4){fill:color-mix(in srgb,var(--blue) 74%,#171347)}
+#stadium{padding:0;min-height:0;background:var(--blue);overflow:visible;isolation:isolate}
+.arena{height:max(calc(100svh - var(--header) - var(--edge)),var(--minArena,610px));position:sticky;top:min(var(--header),calc(100svh - var(--edge) - var(--minArena,610px)));overflow:hidden;background:#04050a;isolation:isolate}
+.runway{height:134svh;pointer-events:none}
+.grounds,.roof,.stands{position:absolute;inset:0;pointer-events:none}
+.grounds{transform-origin:50% 62%;background:#050609}
+.stands{bottom:40%;background:linear-gradient(180deg,#000 10%,#090912 44%,#070911 58%,#202234 59%,#0c0d15 60% 64%,#08080c 65%,#171827 98%,#fff 99%);overflow:hidden}
+.stands:after{content:"";position:absolute;inset:30% 0 0;background:radial-gradient(#d3ceff 1px,transparent 1.5px) 0 0 / 7px 7px,radial-gradient(#7288eb 1px,transparent 2px) 0 0 / 13px 11px;mask-image:linear-gradient(transparent 5%,#0008 35%,#000 63%,transparent 70%,#0009 88%)}
+.arena .grass{height:var(--fieldHeight,51%);background:#158d06;box-shadow:0 -4px 0 white;overflow:visible}
+.arena .grass:before{content:none}.arena .grass svg{height:100%;width:100%;bottom:0;left:0}
+.roof{z-index:2;transform-origin:50% 50%}.roof svg{width:100%;height:100%}
+.board{z-index:3;position:relative;margin:clamp(16px,2.6vw,45px) auto 0}
+.biography{padding:2.5vw 3vw 2vw;gap:3.1vw;grid-template-columns:1.14fr 1.15fr .79fr}
+.arena .score{background:white}.score b{font-variant-numeric:tabular-nums}
+#ball,.ball-shadow{position:absolute;top:0;left:0;bottom:auto;translate:none;will-change:transform;opacity:0;pointer-events:none}
+#ball{z-index:6;filter:none;width:clamp(53px,5.8vw,115px);aspect-ratio:1;user-select:none;-webkit-tap-highlight-color:transparent;outline-offset:6px}
+#ball.live{pointer-events:auto}
+#ball canvas{width:100%;height:100%;display:block;pointer-events:none}
+.ball-shadow{border-radius:50%;background:radial-gradient(ellipse closest-side,#031608b0,transparent);z-index:1;width:100px;height:30px;transform-origin:center}
+.goal-call,.playhint{position:absolute;left:50%;pointer-events:none;z-index:5;white-space:nowrap;text-transform:uppercase;opacity:0}
+.goal-call{top:62%;translate:-50% -50%;font:400 10vw/1 Display;color:white;text-shadow:0 .06em black}
+.playhint{bottom:4%;translate:-50% 0;font:700 clamp(1rem,1.6vw,1.9rem)/1 Condensed;letter-spacing:.04em;color:white;text-shadow:0 2px 4px #004704}
+.outro{position:relative;isolation:isolate;z-index:4;overflow:clip;margin-top:-1px}
+.curl{margin:0;background:transparent}.curl svg{overflow:visible}
+.outro{margin-top:clamp(-290px,-16vw,-100px);pointer-events:none}#contact{pointer-events:auto}
+#contact address{z-index:2}#guitar{transform-origin:52.3% 39.1%}
+#contact a{transition:color .2s}
+.gold #services{background:linear-gradient(var(--blue),#643706)}.gold .tag{filter:none;background:#ffda7d}.gold .tag .code{color:var(--blue)}.gold .hole{background:var(--blue)}
+@media(min-width:769px) and (max-width:1120px){
+.biography{grid-template-columns: .65fr 1.3fr 1fr;gap:2.1vw}.biography h2{grid-column:auto;font-size:7vw}}
+@media(max-width:768px){
+.biography{display:grid;grid-template-columns:1.2fr 1fr;gap:2.6vw;padding:4vw 4vw 3vw}.biography h2{grid-column:1/-1;font-size:14vw}.biography h3{margin-top:0;font-size:1.6rem}.biography p{line-height:1.15}.board{width:93%}.playhint{bottom:6%}.arena .grass svg{width:100%}
+.runway{height:112svh}.outro{margin-top:-17vw}
+}
+@media(max-width:540px){
+.biography{display:block}.biography h3{margin:.5em 0 .2em}.biography p{margin-bottom:.4em}
+.biography>div:last-child{display:grid;grid-template-columns:1.2fr 1fr;gap:.3em 1em}.biography>div:last-child h3{grid-column:1/-1}.biography>div:last-child a{grid-column:1/-1;margin-bottom:.3em}
+}
+@media(prefers-reduced-motion:reduce){.runway,.roof{display:none}.arena{position:relative;top:auto}.rail{overflow-x:auto;touch-action:auto}}
+
+.arena{overflow:clip}
+.playhint{bottom:calc(var(--fieldHeight) * .14);padding:.28em .75em;border-radius:2em;background:#052d11ac}
+#ball{outline-offset:3px}
+#ball:focus-visible{outline:2px solid white}
+.arena .grass:after{content:"";background:#139406;position:absolute;left:0;right:0;top:99.9%;height:100%}
+.roof{left:-16%;right:-16%;top:-24%;bottom:-24%}
+.roof .spokes{stroke-width:1}
+.roof .rib{vector-effect:non-scaling-stroke}
+.roof .rib:not(:first-child){stroke-width:1.6}
+.gold #guitar .string:hover path{stroke:#ffefb5}
+@media(max-width:768px){.roof{left:-25%;right:-25%}.playhint{font-size:1rem;bottom:calc(var(--fieldHeight) * .13)}}
+.arena{display:flow-root;overflow-anchor:none}
+.roof{contain:paint}
+@media(max-width:768px){.arena .grass svg{width:100%;height:100%}}

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 1400 530" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern id="net" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="skewX(-9)"><path d="M0 8V0H8" fill="none" stroke="white" stroke-width="1.8"/></pattern>
+<linearGradient id="light" x2="0" y2="1"><stop stop-color="#002400" stop-opacity=".36"/><stop offset="1" stop-color="#adff68" stop-opacity=".02"/></linearGradient>
+<g id="goal"><path d="M10 361L78 347L158 361L71 386Z" fill="#071d0a" opacity=".34"/><path d="M12 221L70 190V349L12 362Z" fill="#dbeddf" fill-opacity=".25"/><path d="M12 221L70 190V349L12 362ZM12 221L38 172L94 148L70 190ZM12 221V362L38 300V172L12 221H70V349L12 362" fill="url(#net)" stroke="#c5e2d8" stroke-width="2"/><path d="M70 349V190L94 148V282" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round"/><path d="M70 349L94 282" stroke="white" stroke-width="3"/></g>
+<g id="half" fill="none" stroke="#fff" stroke-width="3.5"><path d="M700 97H143L32 483H700M124 162H330L282 401H55M104 222H201L171 348H70M317 214C406 235 399 313 301 333M164 97Q156 108 139 110M35 461Q65 462 66 483"/><ellipse cx="232" cy="273" rx="5" ry="3" fill="white"/></g>
+</defs>
+<rect width="1400" height="530" fill="#149c06"/>
+<path fill="#138e08" d="M112 0h42L-1.5 530h-59Z"/><path fill="#138e08" d="M196 0h42L115.5 530h-59Z"/><path fill="#138e08" d="M280 0h42L232.5 530h-59Z"/><path fill="#138e08" d="M364 0h42L349.5 530h-59Z"/><path fill="#138e08" d="M448 0h42L466.5 530h-59Z"/><path fill="#138e08" d="M532 0h42L583.5 530h-59Z"/><path fill="#138e08" d="M616 0h42L700.5 530h-59Z"/><path fill="#138e08" d="M700 0h42L817.5 530h-59Z"/><path fill="#138e08" d="M784 0h42L934.5 530h-59Z"/><path fill="#138e08" d="M868 0h42L1051.5 530h-59Z"/><path fill="#138e08" d="M952 0h42L1168.5 530h-59Z"/><path fill="#138e08" d="M1036 0h42L1285.5 530h-59Z"/><path fill="#138e08" d="M1120 0h42L1402.5 530h-59Z"/><path fill="#138e08" d="M1204 0h42L1519.5 530h-59Z"/>
+<rect width="1400" height="530" fill="url(#light)"/>
+<path fill="#052d12" opacity=".13" d="M0 0H1400V433Q890 67 0 206Z"/>
+<use href="#half"/><use href="#half" transform="translate(1400) scale(-1 1)"/>
+<g fill="none" stroke="white" stroke-width="3.5"><ellipse cx="700" cy="273" rx="129" ry="71"/><ellipse cx="700" cy="273" rx="9" ry="5" fill="white"/><path d="M700 97V483"/></g>
+<use id="netL" href="#goal"/><use id="netR" href="#goal" transform="translate(1400) scale(-1 1)"/>
+</svg>
